@@ -39,8 +39,8 @@ window.MCLAB_DATA = {
     ],
     "photoRevision": "2026-10-10-original-assets",
     "logoImage": "assets/images/mclab-official-logo.jpg",
-    "builtAt": "2026-11-23T10:38:18+09:00",
-    "statusDate": "2026-11-23"
+    "builtAt": "2026-12-06T16:35:49+09:00",
+    "statusDate": "2026-12-06"
   },
   "pi": {
     "name": "Kanghyun Nam",
@@ -266,95 +266,95 @@ window.MCLAB_DATA = {
   ],
   "news": [
     {
-      "date": "2026-01-30",
       "tag": "Lab life",
+      "date": "2026-01-30",
+      "source": "https://sites.google.com/view/mclab/",
+      "title": "Celebrating together, welcoming new members",
       "image": "media/news/birthday-2026/3a71b24a7f-photo.jpg",
       "text": "The lab celebrated Seungcheol’s birthday together with new MCLab members. Happy birthday, and welcome to the team!",
-      "title": "Celebrating together, welcoming new members",
-      "source": "https://sites.google.com/view/mclab/",
       "id": "birthday-2026"
     },
     {
-      "date": "2025-08-01",
       "tag": "Milestone",
+      "date": "2025-08-01",
+      "source": "https://sites.google.com/view/mclab/",
+      "title": "Mobility Control Laboratory opens at DGIST",
       "image": "",
       "text": "We are excited to announce the opening of the Mobility Control Laboratory at DGIST. We warmly welcome new members—students, researchers, and collaborators eager to shape the future of mobility. The lab opening event was held on August 1, 2025.",
-      "title": "Mobility Control Laboratory opens at DGIST",
-      "source": "https://sites.google.com/view/mclab/",
       "id": "dgist-opening"
     }
   ],
   "gallery": [
     {
       "date": "",
+      "alt": "MCLab team with the laboratory mobility platform.",
+      "source": "",
+      "title": "Together at the laboratory",
       "image": "media/gallery/lab-team/b69919169f-photo.jpg",
       "text": "MCLab team with the laboratory mobility platform.",
-      "title": "Together at the laboratory",
-      "source": "",
-      "alt": "MCLab team with the laboratory mobility platform.",
       "id": "lab-team"
     },
     {
       "date": "",
+      "alt": "A spring gathering of the MCLab community.",
+      "source": "",
+      "title": "Spring gathering",
       "image": "media/gallery/spring-gathering/c95e7f6e60-photo.jpg",
       "text": "A spring gathering of the MCLab community.",
-      "title": "Spring gathering",
-      "source": "",
-      "alt": "A spring gathering of the MCLab community.",
       "id": "spring-gathering"
     },
     {
       "date": "",
+      "alt": "Research exchange and group photographs from the original lab archive.",
+      "source": "",
+      "title": "Research exchange",
       "image": "media/gallery/tsinghua-exchange/776c4b74ab-photo.jpg",
       "text": "Research exchange and group photographs from the original lab archive.",
-      "title": "Research exchange",
-      "source": "",
-      "alt": "Research exchange and group photographs from the original lab archive.",
       "id": "tsinghua-exchange"
     },
     {
       "date": "",
+      "alt": "Conference photographs from the MCLab archive.",
+      "source": "",
+      "title": "Conference moments",
       "image": "media/gallery/conference-moments/5336647b63-photo.jpg",
       "text": "Conference photographs from the MCLab archive.",
-      "title": "Conference moments",
-      "source": "",
-      "alt": "Conference photographs from the MCLab archive.",
       "id": "conference-moments"
     },
     {
       "date": "",
+      "alt": "Workshop moments shared by the lab community.",
+      "source": "",
+      "title": "Winter workshop",
       "image": "media/gallery/winter-workshop/264e4bd331-photo.jpg",
       "text": "Workshop moments shared by the lab community.",
-      "title": "Winter workshop",
-      "source": "",
-      "alt": "Workshop moments shared by the lab community.",
       "id": "winter-workshop"
     },
     {
       "date": "",
+      "alt": "Graduation photographs from the original lab archive.",
+      "source": "",
+      "title": "Graduation moments",
       "image": "media/gallery/graduation-moments/22c55481ba-photo.jpg",
       "text": "Graduation photographs from the original lab archive.",
-      "title": "Graduation moments",
-      "source": "",
-      "alt": "Graduation photographs from the original lab archive.",
       "id": "graduation-moments"
     },
     {
       "date": "",
+      "alt": "The laboratory driving simulator and experimental setup.",
+      "source": "",
+      "title": "Driving simulator",
       "image": "media/gallery/driving-simulator/b842e43a58-photo.jpg",
       "text": "The laboratory driving simulator and experimental setup.",
-      "title": "Driving simulator",
-      "source": "",
-      "alt": "The laboratory driving simulator and experimental setup.",
       "id": "driving-simulator"
     },
     {
       "date": "",
+      "alt": "An experimental mobility platform at the test track.",
+      "source": "",
+      "title": "Vehicle testing",
       "image": "media/gallery/vehicle-testing/200466549d-photo.jpg",
       "text": "An experimental mobility platform at the test track.",
-      "title": "Vehicle testing",
-      "source": "",
-      "alt": "An experimental mobility platform at the test track.",
       "id": "vehicle-testing"
     }
   ],
@@ -444,8 +444,8 @@ window.MCLAB_DATA = {
       "email": "hjh8486@dgist.ac.kr",
       "photo": "media/people/jihoon-hwang/230f127376-photo.jpg",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
+      "graduated": "",
       "website": ""
     },
     {
@@ -456,11 +456,11 @@ window.MCLAB_DATA = {
       "interest": "AI-based e-chassis control and precision motion control",
       "email": "mh_kim@dgist.ac.kr",
       "photo": "media/people/minhyeong-kim/4884e8ad83-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "jinwoo-kim",
@@ -470,11 +470,11 @@ window.MCLAB_DATA = {
       "interest": "Integrated vehicle dynamics and e-chassis modeling / control",
       "email": "jinwoo.kim@dgist.ac.kr",
       "photo": "media/people/jinwoo-kim/b580538a88-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "yejin-lee",
@@ -484,11 +484,11 @@ window.MCLAB_DATA = {
       "interest": "Battery system design and control for robots and mobility",
       "email": "yejin.lee@dgist.ac.kr",
       "photo": "media/people/yejin-lee/9e84c08567-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "wonchang-yang",
@@ -498,11 +498,11 @@ window.MCLAB_DATA = {
       "interest": "Advanced motion control of multi-actuating steer-by-wire systems",
       "email": "wchyang@dgist.ac.kr",
       "photo": "media/people/wonchang-yang/373b885f15-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "gibeom-kim",
@@ -512,11 +512,11 @@ window.MCLAB_DATA = {
       "interest": "Bilateral motion control for teleoperated mobility",
       "email": "gbkim@dgist.ac.kr",
       "photo": "media/people/gibeom-kim/ad77965fa9-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "hyeongseon-jeon",
@@ -526,11 +526,11 @@ window.MCLAB_DATA = {
       "interest": "Integrated vehicle dynamics and active roll control",
       "email": "sun@dgist.ac.kr",
       "photo": "media/people/hyeongseon-jeon/7adb02c097-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "jeonghyeon-woo",
@@ -540,11 +540,11 @@ window.MCLAB_DATA = {
       "interest": "Teleoperated mobility and advanced visual feedback",
       "email": "woo@dgist.ac.kr",
       "photo": "media/people/jeonghyeon-woo/d970727da1-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "seungchul-shin",
@@ -554,11 +554,11 @@ window.MCLAB_DATA = {
       "interest": "Future mobility mechanisms, motion control, and tilting mobility",
       "email": "witguy0130@dgist.ac.kr",
       "photo": "media/people/seungchul-shin/fcce3aabe6-shin.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "jeongwon-lee",
@@ -568,11 +568,11 @@ window.MCLAB_DATA = {
       "interest": "Integrated vehicle dynamics and EMB system control",
       "email": "jeongwon35@dgist.ac.kr",
       "photo": "media/people/jeongwon-lee/5f13a187fa-lee.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "sungeun-park",
@@ -582,11 +582,11 @@ window.MCLAB_DATA = {
       "interest": "Integrated vehicle dynamics and active rear steering",
       "email": "separk@dgist.ac.kr",
       "photo": "media/people/sungeun-park/292341f173-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "geonwoo-park",
@@ -596,11 +596,11 @@ window.MCLAB_DATA = {
       "interest": "High-performance electric vehicle motion control",
       "email": "felixpark0505@dgist.ac.kr",
       "photo": "media/people/geonwoo-park/079271a65d-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "donggyu-kim",
@@ -610,11 +610,11 @@ window.MCLAB_DATA = {
       "interest": "Steer-by-Wire system control",
       "email": "chocohopang@kookmin.ac.kr",
       "photo": "media/people/donggyu-kim/17eeaec802-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "heewon-choi",
@@ -624,11 +624,11 @@ window.MCLAB_DATA = {
       "interest": "EMB system control",
       "email": "chw4491@naver.com",
       "photo": "media/people/heewon-choi/6dea99236b-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "seongil-cho",
@@ -638,11 +638,11 @@ window.MCLAB_DATA = {
       "interest": "AI-assisted vehicle control",
       "email": "tjddlf7545@dgist.ac.kr",
       "photo": "media/people/seongil-cho/933f34f351-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "sanghyeok-park",
@@ -652,11 +652,11 @@ window.MCLAB_DATA = {
       "interest": "Active suspension control",
       "email": "sh604546@dgist.ac.kr",
       "photo": "media/people/sanghyeok-park/5dacf3dc33-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     },
     {
       "id": "nayoon-kim",
@@ -666,11 +666,11 @@ window.MCLAB_DATA = {
       "interest": "Personal tilting mobility control",
       "email": "kny1210@dgist.ac.kr",
       "photo": "media/people/nayoon-kim/b6414cbae8-photo.jpg",
+      "nameKo": "",
       "joined": "",
-      "graduated": "",
       "affiliation": "",
-      "website": "",
-      "nameKo": ""
+      "graduated": "",
+      "website": ""
     }
   ],
   "publications": [
@@ -689,11 +689,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2027,
       "featured": false
     },
@@ -712,11 +712,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2027,
       "featured": false
     },
@@ -734,13 +734,36 @@ window.MCLAB_DATA = {
       "code": "",
       "project": "",
       "pdf": "",
-      "sourceRanking": "",
-      "source": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "source": "",
+      "sourceCitation": "",
       "year": 2027,
+      "featured": false
+    },
+    {
+      "id": "j26-rls",
+      "title": "Data-Driven RLS Filtering for Adaptive Noise Reduction in Roll-to-Roll Systems: A Paired Comparison Across Yarn Stiffness Conditions",
+      "authors": "A. Neaz, E. Lee, B. Kim*, and K. H. Nam*",
+      "venue": "Machines",
+      "doi": "10.3390/machines14121414",
+      "type": "Journal",
+      "status": "Published",
+      "details": "Vol. 14, no. 12, Article 1414",
+      "era": "DGIST",
+      "note": "Published 2026-12-01. Kanghyun Nam (DGIST) and Byeongil Kim are co-corresponding authors.",
+      "sourceCitation": "Neaz, A.; Lee, E.; Kim, B.; Nam, K. Data-Driven RLS Filtering for Adaptive Noise Reduction in Roll-to-Roll Systems: A Paired Comparison Across Yarn Stiffness Conditions. Machines 2026, 14(12), 1414. https://doi.org/10.3390/machines14121414",
+      "source": "https://www.mdpi.com/2075-1702/14/12/1414",
+      "code": "",
+      "video": "",
+      "pdf": "",
+      "image": "",
+      "sourceRanking": "",
+      "project": "",
+      "url": "",
+      "year": 2026,
       "featured": false
     },
     {
@@ -759,10 +782,10 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": true
     },
@@ -782,10 +805,10 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": true
     },
@@ -804,11 +827,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": false
     },
@@ -827,11 +850,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": false
     },
@@ -851,10 +874,10 @@ window.MCLAB_DATA = {
       "sourceRanking": "JCR Top 4.3%",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": false
     },
@@ -874,10 +897,10 @@ window.MCLAB_DATA = {
       "sourceRanking": "JCR Top 4.3%",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": false
     },
@@ -897,10 +920,10 @@ window.MCLAB_DATA = {
       "sourceRanking": "JCR Top 4.3%",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": false
     },
@@ -920,10 +943,10 @@ window.MCLAB_DATA = {
       "sourceRanking": "JCR Top 4.3%",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": true
     },
@@ -942,11 +965,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": 2026,
       "featured": false
     },
@@ -1908,11 +1931,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": null,
       "featured": false
     },
@@ -1931,11 +1954,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": null,
       "featured": false
     },
@@ -1954,11 +1977,11 @@ window.MCLAB_DATA = {
       "project": "",
       "source": "https://sites.google.com/view/mclab/publications",
       "pdf": "",
-      "sourceRanking": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "sourceCitation": "",
       "year": null,
       "featured": false
     },
@@ -1976,12 +1999,12 @@ window.MCLAB_DATA = {
       "code": "",
       "project": "",
       "pdf": "",
-      "sourceRanking": "",
-      "source": "",
-      "sourceCitation": "",
       "image": "",
       "note": "",
+      "sourceRanking": "",
       "url": "",
+      "source": "",
+      "sourceCitation": "",
       "year": null,
       "featured": false
     }
@@ -1995,13 +2018,13 @@ window.MCLAB_DATA = {
       "category": "Industry",
       "start": "2026-12-01",
       "end": "2027-09-30",
-      "status": "Upcoming",
+      "status": "Ongoing",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
-      "source": "",
       "summary": "",
       "url": "",
+      "source": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2015,10 +2038,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/i3/203ddd3899-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "Ongoing"
     },
     {
@@ -2032,10 +2055,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/i2/89941b6414-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2048,11 +2071,11 @@ window.MCLAB_DATA = {
       "end": "2027-06",
       "status": "Ongoing",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
-      "source": "",
       "summary": "",
       "url": "",
+      "source": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2065,11 +2088,11 @@ window.MCLAB_DATA = {
       "end": "2031-08",
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2083,10 +2106,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/g2/df9bdb5227-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2100,10 +2123,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/i1/dc50156724-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2117,10 +2140,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/g6/361874fa15-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2134,10 +2157,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/g3/2122203b0c-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2151,10 +2174,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/g4/4075bea11d-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2168,10 +2191,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2185,10 +2208,10 @@ window.MCLAB_DATA = {
       "status": "Ongoing",
       "source": "https://sites.google.com/view/mclab/projects",
       "image": "media/projects/g5/940bf6fe26-figure.svg",
-      "leadRole": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
       "statusMode": "auto"
     },
     {
@@ -2202,10 +2225,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2219,10 +2242,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2236,10 +2259,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2253,10 +2276,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2270,10 +2293,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2287,10 +2310,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2304,10 +2327,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2321,10 +2344,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2337,11 +2360,11 @@ window.MCLAB_DATA = {
       "end": "2022-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2355,10 +2378,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2371,11 +2394,11 @@ window.MCLAB_DATA = {
       "end": "2022-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2388,11 +2411,11 @@ window.MCLAB_DATA = {
       "end": "2021-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2405,11 +2428,11 @@ window.MCLAB_DATA = {
       "end": "2022-05",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2422,11 +2445,11 @@ window.MCLAB_DATA = {
       "end": "2021-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2439,11 +2462,11 @@ window.MCLAB_DATA = {
       "end": "2022-12",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2456,11 +2479,11 @@ window.MCLAB_DATA = {
       "end": "2021-09",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2473,11 +2496,11 @@ window.MCLAB_DATA = {
       "end": "2022-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2490,11 +2513,11 @@ window.MCLAB_DATA = {
       "end": "2022-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2507,11 +2530,11 @@ window.MCLAB_DATA = {
       "end": "2020-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2524,11 +2547,11 @@ window.MCLAB_DATA = {
       "end": "2020-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2541,11 +2564,11 @@ window.MCLAB_DATA = {
       "end": "2022-12",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2559,10 +2582,10 @@ window.MCLAB_DATA = {
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
       "leadRole": "PI",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2575,11 +2598,11 @@ window.MCLAB_DATA = {
       "end": "2022-12",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2592,11 +2615,11 @@ window.MCLAB_DATA = {
       "end": "2021-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2609,11 +2632,11 @@ window.MCLAB_DATA = {
       "end": "2020-12",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2626,11 +2649,11 @@ window.MCLAB_DATA = {
       "end": "2020-01",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2643,11 +2666,11 @@ window.MCLAB_DATA = {
       "end": "2020-07",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2660,11 +2683,11 @@ window.MCLAB_DATA = {
       "end": "2022-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2677,11 +2700,11 @@ window.MCLAB_DATA = {
       "end": "2019-10",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2694,11 +2717,11 @@ window.MCLAB_DATA = {
       "end": "2020-03",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2711,11 +2734,11 @@ window.MCLAB_DATA = {
       "end": "2020-09",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2728,11 +2751,11 @@ window.MCLAB_DATA = {
       "end": "2019-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2745,11 +2768,11 @@ window.MCLAB_DATA = {
       "end": "2018-10",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2762,11 +2785,11 @@ window.MCLAB_DATA = {
       "end": "2018-10",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2779,11 +2802,11 @@ window.MCLAB_DATA = {
       "end": "2019-01",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2796,11 +2819,11 @@ window.MCLAB_DATA = {
       "end": "2018-06",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2813,11 +2836,11 @@ window.MCLAB_DATA = {
       "end": "2019-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2830,11 +2853,11 @@ window.MCLAB_DATA = {
       "end": "2018-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2847,11 +2870,11 @@ window.MCLAB_DATA = {
       "end": "2017-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2864,11 +2887,11 @@ window.MCLAB_DATA = {
       "end": "2020-10",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2881,11 +2904,11 @@ window.MCLAB_DATA = {
       "end": "2016-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2898,11 +2921,11 @@ window.MCLAB_DATA = {
       "end": "2017-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2915,11 +2938,11 @@ window.MCLAB_DATA = {
       "end": "2016-11",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     },
     {
@@ -2932,130 +2955,130 @@ window.MCLAB_DATA = {
       "end": "2016-02",
       "status": "Completed",
       "source": "https://sites.google.com/view/mclab/projects",
-      "leadRole": "",
-      "image": "",
       "attachment": "",
       "summary": "",
       "url": "",
+      "leadRole": "",
+      "image": "",
       "statusMode": "auto"
     }
   ],
   "researchTopics": [
     {
-      "image": "media/research/integrated-motion/dbe78ef9bc-AI_motion.jpg",
-      "title": "Integrated vehicle motion control: AI-assisted estimation and chassis control",
-      "video": "",
       "source": "",
+      "title": "Integrated vehicle motion control: AI-assisted estimation and chassis control",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Unified optimization of steering, braking, and powertrain dynamics for enhanced vehicle performance. Implements advanced AI-driven algorithms for adaptability and efficiency. Aims to ensure stability, safety, and improved driving experience.",
+      "image": "media/research/integrated-motion/dbe78ef9bc-AI_motion.jpg",
       "id": "integrated-motion"
     },
     {
-      "image": "media/research/remote-mobility/677fa8d70f-Tele.jpg",
-      "title": "Digital Twin-Enabled Teleoperation with Predictive Visual Feedback and Delay Compensation",
-      "video": "",
       "source": "",
+      "title": "Digital Twin-Enabled Teleoperation with Predictive Visual Feedback and Delay Compensation",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Digital twin-based teleoperation integrating four-camera surround-view reconstruction, predictive vehicle-state estimation, and delay-compensated steering control. Provides real-time visual overlays of predicted trajectories and risk regions to enhance remote driving accuracy, stability, and situational awareness under communication delays.",
+      "image": "media/research/remote-mobility/677fa8d70f-Tele.jpg",
       "id": "remote-mobility"
     },
     {
-      "image": "media/research/aarb-roll-handling/f848edc386-aarb.jpg",
-      "title": "Integrated Roll and Handling Control Algorithm for Active Anti-Roll Bar (AARB)",
-      "video": "",
       "source": "",
+      "title": "Integrated Roll and Handling Control Algorithm for Active Anti-Roll Bar (AARB)",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Feedforward roll-moment control from predicted lateral acceleration with yaw-rate-feedback front-rear torque allocation for roll suppression and handling, verified by Simscape-CarSim co-simulation.",
+      "image": "media/research/aarb-roll-handling/f848edc386-aarb.jpg",
       "id": "aarb-roll-handling"
     },
     {
-      "image": "media/research/learning-tire-state/79f6f47f32-observer.jpg",
-      "title": "Learning-based Tire Force and Vehicle State Estimation",
-      "video": "",
       "source": "",
+      "title": "Learning-based Tire Force and Vehicle State Estimation",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Physical-AI framework combining GP-augmented EKF/UKF with vehicle dynamics models and onboard sensors to estimate tire forces, sideslip and road friction online for robust integrated chassis control.",
+      "image": "media/research/learning-tire-state/79f6f47f32-observer.jpg",
       "id": "learning-tire-state"
     },
     {
-      "image": "media/research/future-echassis/b48958fb1c-sbw.jpg",
-      "title": "Steer-by-Wire: Real-Vehicle Testing and Advanced Control Functions",
-      "video": "",
       "source": "",
+      "title": "Steer-by-Wire: Real-Vehicle Testing and Advanced Control Functions",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Developing and evaluating Steer-by-Wire algorithms through real-vehicle testing and actuator experiments. Research focuses on steering-feel generation, variable steering ratio, and fault-tolerant control to improve steering response, handling, and driver comfort.",
+      "image": "media/research/future-echassis/b48958fb1c-sbw.jpg",
       "id": "future-echassis"
     },
     {
-      "image": "media/research/learning-estimation/6f7036ccf6-emb.jpg",
-      "title": "Electromechanical Brake (EMB) Modeling and Control",
-      "video": "",
       "source": "",
+      "title": "Electromechanical Brake (EMB) Modeling and Control",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Nonlinear modeling and UKF-based clamping-force estimation for electromechanical brake (EMB) systems. Integrates cascaded force-position control with wheel-slip control for anti-lock braking, validated through hardware experiments and vehicle simulations.",
+      "image": "media/research/learning-estimation/6f7036ccf6-emb.jpg",
       "id": "learning-estimation"
     },
     {
-      "image": "media/research/mobility-mechanism/e742db343d-Tilting.jpg",
-      "title": "New mobility mechanism and motion control",
-      "video": "",
       "source": "",
+      "title": "New mobility mechanism and motion control",
       "program": "mechatronics",
+      "video": "",
       "description": "Design and analysis of innovative mobility platforms with novel mechanical structures. Utilizes modeling and simulation techniques to evaluate stability, maneuverability, and efficiency.",
+      "image": "media/research/mobility-mechanism/e742db343d-Tilting.jpg",
       "id": "mobility-mechanism"
     },
     {
-      "image": "media/research/ecorner/048043ff75-ecm.jpg",
-      "title": "e-Corner module future mobility: advanced motion control",
-      "video": "",
       "source": "",
+      "title": "e-Corner module future mobility: advanced motion control",
       "program": "mechatronics",
+      "video": "",
       "description": "Development of modular wheel units integrating independent steering, driving, braking, and suspension functions. Enables enhanced vehicle maneuverability, flexibility, and performance in future urban mobility.",
+      "image": "media/research/ecorner/048043ff75-ecm.jpg",
       "id": "ecorner"
     },
     {
-      "image": "media/research/48v-steering/9ae3e9dc5b-sbw.jpg",
-      "title": "Learning-Based High-Precision Steer-by-Wire Control",
-      "video": "",
       "source": "https://sites.google.com/view/mclab/research-areas",
+      "title": "Learning-Based High-Precision Steer-by-Wire Control",
       "program": "mechatronics",
+      "video": "",
       "description": "TCN-based rack-force estimation and adaptive gain scheduling for high-precision Steer-by-Wire position control. Combines super-twisting sliding-mode and feedforward-feedback control, with performance evaluation using real-time CarSim HIL and physical steering actuators.",
+      "image": "media/research/48v-steering/9ae3e9dc5b-sbw.jpg",
       "id": "48v-steering"
     },
     {
-      "image": "media/research/data-driven/abe6422dda-Linear.jpg",
-      "title": "Data-driven modeling and control",
-      "video": "",
       "source": "",
+      "title": "Data-driven modeling and control",
       "program": "mechatronics",
+      "video": "",
       "description": "Development of data-driven approaches for accurate system modeling, state estimation, and optimized control algorithms, enhancing adaptability and real-time performance.",
+      "image": "media/research/data-driven/abe6422dda-Linear.jpg",
       "id": "data-driven"
     },
     {
-      "image": "media/research/human-machine/2ffc82155b-HMI.jpg",
-      "title": "Human–machine interface (HMI)",
-      "video": "https://raw.githubusercontent.com/mclab-dgist/mclab-dgist.github.io/main/mclab/content/research/human-machine/SBW.mp4",
       "source": "https://sites.google.com/view/mclab/research-areas",
+      "title": "Human–machine interface (HMI)",
       "program": "mechatronics",
+      "video": "https://raw.githubusercontent.com/mclab-dgist/mclab-dgist.github.io/main/mclab/content/research/human-machine/SBW.mp4",
       "description": "Design of intuitive interfaces to enhance driving safety, comfort, and users’ new experiences through optimized driver–vehicle interaction.",
+      "image": "media/research/human-machine/2ffc82155b-HMI.jpg",
       "id": "human-machine"
     },
     {
-      "image": "media/research/ai-powered-sbw/ac2aaaaea6-AI_SBW.jpg",
-      "title": "AI-Powered Steer-by-Wire: Natural-Language Steering Personalization",
-      "video": "",
       "source": "",
+      "title": "AI-Powered Steer-by-Wire: Natural-Language Steering Personalization",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Developing natural-language steering personalization with NVIDIA Thor selecting tuning policies and Infineon AURIX TC397 executing real-time closed-loop control. Independent safety checks validate parameter updates, with evaluation on a physical Steer-by-Wire test bench and real-time HIL platform.",
+      "image": "media/research/ai-powered-sbw/ac2aaaaea6-AI_SBW.jpg",
       "id": "ai-powered-sbw"
     },
     {
-      "image": "media/research/vla-vehicle-motion-control/2ad087a88f-vmc.jpg",
-      "title": "VLA-Based Integrated Vehicle Motion Control",
-      "video": "",
       "source": "",
+      "title": "VLA-Based Integrated Vehicle Motion Control",
       "program": "vehicle-dynamics",
+      "video": "",
       "description": "Developing high-level vision-language-action decision-making on NVIDIA Thor for motion targets and control priorities. MOTION ORCHESTRA combines real-time feedforward and feedback commands before safety-constrained multi-actuator allocation, with evaluation using CarMaker HIL and physical actuator benches.",
+      "image": "media/research/vla-vehicle-motion-control/2ad087a88f-vmc.jpg",
       "id": "vla-vehicle-motion-control"
     }
   ]
