@@ -1,0 +1,18 @@
+# UTF-8 / 항목: 값 / 이 폴더에는 공개 가능한 자료만 넣으세요.
+# 공개: false는 홈페이지에서만 숨깁니다. 공개 GitHub 저장소의 파일 자체는 열람될 수 있습니다.
+ID: j26-rls
+공개: true
+표시순서: 9
+연도: 2026
+제목: Data-Driven RLS Filtering for Adaptive Noise Reduction in Roll-to-Roll Systems: A Paired Comparison Across Yarn Stiffness Conditions
+저자: A. Neaz, E. Lee, B. Kim*, and K. H. Nam*
+학술지: Machines
+DOI: 10.3390/machines14121414
+종류: Journal
+상태: Published
+권호쪽: Vol. 14, no. 12, Article 1414
+대표논문: false
+소속구분: DGIST
+참고: Published 2026-12-01. Kanghyun Nam (DGIST) and Byeongil Kim are co-corresponding authors.
+원문서지: Neaz, A.; Lee, E.; Kim, B.; Nam, K. Data-Driven RLS Filtering for Adaptive Noise Reduction in Roll-to-Roll Systems: A Paired Comparison Across Yarn Stiffness Conditions. Machines 2026, 14(12), 1414. https://doi.org/10.3390/machines14121414
+출처: https://www.mdpi.com/2075-1702/14/12/1414
