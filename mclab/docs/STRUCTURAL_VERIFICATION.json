@@ -1,6 +1,6 @@
 {
-  "checks": 578,
-  "passed": 578,
+  "checks": 573,
+  "passed": 573,
   "results": [
     {
       "test": "people records preserved",
@@ -1320,26 +1320,6 @@
     },
     {
       "test": "publications/archive-2012-41/doi preserved",
-      "pass": true
-    },
-    {
-      "test": "publications/wip-tcn/title preserved",
-      "pass": true
-    },
-    {
-      "test": "publications/wip-tcn/authors preserved",
-      "pass": true
-    },
-    {
-      "test": "publications/wip-tcn/venue preserved",
-      "pass": true
-    },
-    {
-      "test": "publications/wip-tcn/year preserved",
-      "pass": true
-    },
-    {
-      "test": "publications/wip-tcn/doi preserved",
       "pass": true
     },
     {

@@ -1919,29 +1919,6 @@
         "featured": false
       },
       {
-        "id": "wip-tcn",
-        "title": "TCN-Guided Gain Scheduling for Super-Twisting Sliding-Mode Control of a Steer-by-Wire Road-Wheel Actuator",
-        "authors": "M. Kim, S. Lee, and K. H. Nam*",
-        "venue": "IEEE Transactions on Industrial Electronics",
-        "doi": "",
-        "type": "Journal",
-        "status": "In preparation",
-        "details": "",
-        "era": "DGIST",
-        "video": "",
-        "code": "",
-        "project": "",
-        "source": "https://sites.google.com/view/mclab/publications",
-        "note": "",
-        "pdf": "",
-        "sourceCitation": "",
-        "sourceRanking": "",
-        "url": "",
-        "image": "",
-        "year": null,
-        "featured": false
-      },
-      {
         "id": "review-hierarchical",
         "title": "Hierarchical Integrated Motion Control for Four-Wheel-Independent Steering and Driving Vehicles With Tire-Force-Level Closed-Loop Realization",
         "authors": "Y. Seo, J. Hwang, A. Khajepour, S. Oh*, and K. H. Nam*",
@@ -3032,7 +3009,8 @@
   },
   "forbiddenIds": {
     "publications": [
-      "review-airbag1"
+      "review-airbag1",
+      "wip-tcn"
     ],
     "researchTopics": [
       "ros-navigation",
