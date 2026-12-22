@@ -647,20 +647,6 @@
         "website": ""
       },
       {
-        "id": "sanghyeok-park",
-        "name": "Sanghyeok Park",
-        "role": "Undergraduate Intern (3rd year)",
-        "group": "Undergraduate interns",
-        "interest": "Active suspension control",
-        "email": "sh604546@dgist.ac.kr",
-        "photo": "media/people/sanghyeok-park/5dacf3dc33-photo.jpg",
-        "graduated": "",
-        "nameKo": "",
-        "joined": "",
-        "affiliation": "",
-        "website": ""
-      },
-      {
         "id": "nayoon-kim",
         "name": "Nayoon Kim",
         "role": "Undergraduate Intern (3rd year)",
@@ -3039,7 +3025,7 @@
     "assets/video/research/DualSbW.mp4"
   ],
   "protectedAssets": {
-    "assets/js/app.js": "7415d65dc12424ad07b53165c2eedc637815e4418486409e8485747696450450",
+    "assets/js/app.js": "bf8014bce9525fe7f558ba58575f53c8d01250893baf360efaa0dc5e91b56a55",
     "assets/css/style.css": "9bbfe09eba7d78413456c0b767872df9a142e108166ac84f8bad3c9369910de7"
   }
 }

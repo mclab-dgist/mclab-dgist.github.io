@@ -1,6 +1,6 @@
 {
-  "checks": 573,
-  "passed": 573,
+  "checks": 569,
+  "passed": 569,
   "results": [
     {
       "test": "people records preserved",
@@ -244,22 +244,6 @@
     },
     {
       "test": "people/seongil-cho/group preserved",
-      "pass": true
-    },
-    {
-      "test": "people/sanghyeok-park/name preserved",
-      "pass": true
-    },
-    {
-      "test": "people/sanghyeok-park/nameKo preserved",
-      "pass": true
-    },
-    {
-      "test": "people/sanghyeok-park/role preserved",
-      "pass": true
-    },
-    {
-      "test": "people/sanghyeok-park/group preserved",
       "pass": true
     },
     {

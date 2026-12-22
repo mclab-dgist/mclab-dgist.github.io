@@ -145,22 +145,6 @@
   },
   {
     "category": "portrait",
-    "label": "Sanghyeok Park",
-    "source": "박상혁.jpg",
-    "source_dimensions": [
-      420,
-      522
-    ],
-    "source_sha256": "456cc53779aadcb971557dde7488b2e2fe7f0284f925ed4139c80767ce2bc116",
-    "destination": "content/people/sanghyeok-park/photo.jpg",
-    "web_dimensions": [
-      420,
-      522
-    ],
-    "web_bytes": 41673
-  },
-  {
-    "category": "portrait",
     "label": "Nayoon Kim",
     "source": "김나윤.jpg",
     "source_dimensions": [
