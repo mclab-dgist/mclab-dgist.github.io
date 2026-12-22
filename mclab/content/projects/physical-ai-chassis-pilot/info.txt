@@ -1,0 +1,13 @@
+# MCLab public project information.
+ID: physical-ai-chassis-pilot
+공개: true
+표시순서: 9
+코드: RS-2026-25627522
+제목: Development of Fundamental Physical AI Technologies for Integrated Chassis and Powertrain Control of Electrified Mobility under Complex Driving Conditions
+지원기관: Ministry of Science and ICT (MSIT)
+지원구분: Government
+시작: 2026-11
+종료: 2027-03
+상태: auto
+책임구분: Co-PI
+요약: Pilot project under the 4극3특 과학기술혁신지원사업 / 미래유망 원천기술 개발, administered by the INNOPOLIS Foundation. Project No. RS-2026-25627522.

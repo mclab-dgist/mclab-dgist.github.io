@@ -2006,6 +2006,22 @@
         "statusMode": "auto"
       },
       {
+        "id": "physical-ai-chassis-pilot",
+        "code": "RS-2026-25627522",
+        "title": "Development of Fundamental Physical AI Technologies for Integrated Chassis and Powertrain Control of Electrified Mobility under Complex Driving Conditions",
+        "funder": "Ministry of Science and ICT (MSIT)",
+        "category": "Government",
+        "start": "2026-11",
+        "end": "2027-03",
+        "leadRole": "Co-PI",
+        "summary": "Pilot project under the 4극3특 과학기술혁신지원사업 / 미래유망 원천기술 개발, administered by the INNOPOLIS Foundation. Project No. RS-2026-25627522.",
+        "source": "",
+        "attachment": "",
+        "url": "",
+        "image": "",
+        "statusMode": "auto"
+      },
+      {
         "id": "i3",
         "code": "I-3",
         "title": "Development of Control Software for a Chassis Dynamometer Steering Module",
