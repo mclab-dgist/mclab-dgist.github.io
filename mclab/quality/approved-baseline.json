@@ -3025,8 +3025,7 @@
     "assets/video/research/DualSbW.mp4"
   ],
   "protectedAssets": {
-    "assets/js/app.js": "cbd72e3659004f18563b507bee282a453d9a3113f53a758b57798fbafffb0dbd",
-    "assets/css/style.css": "3f449c62d2ab51541d4a6270d21dbb721a01bf522cd7d6552616da2afcb2eb50",
-    "assets/images/mclab-axis-logo.webp": "c32099f3d23c364a2ce917ca22992edd50fb2ddc8ccd4c1ec34a37abb361e9ae"
+    "assets/js/app.js": "bf8014bce9525fe7f558ba58575f53c8d01250893baf360efaa0dc5e91b56a55",
+    "assets/css/style.css": "9bbfe09eba7d78413456c0b767872df9a142e108166ac84f8bad3c9369910de7"
   }
 }
